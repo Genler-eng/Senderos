@@ -1,0 +1,9 @@
+<h2>Panel de guías</h2>
+<p>Hola, {{ sesion.nombre() }}.</p>
+<p>
+  Mapa 3D (beta): {{ config.beta() ? 'activado' : 'apagado' }}
+  <button type="button" (click)="config.activarBeta()">Activar beta</button>
+  <button type="button" (click)="config.desactivarBeta()">Apagar beta</button>
+</p>
+<p><a routerLink="/mapa-3d">Abrir mapa 3D</a></p>
+<button type="button" (click)="sesion.cerrar()">Cerrar sesión</button>

@@ -1,0 +1,11 @@
+nav { display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 0.5rem 0; }
+nav a {
+  padding: 0.3rem 0.85rem;
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  background: white;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+nav a:hover { background: var(--verde-100); }
+.aviso { background: #fff1c2; color: #7a5b00; padding: 0.6rem 0.9rem; border-radius: 10px; }

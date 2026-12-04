@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440"><defs><linearGradient id="cielo3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9c9d3"/><stop offset="1" stop-color="#eef2f4"/></linearGradient></defs>
+<rect width="800" height="440" fill="url(#cielo3)"/>
+<circle cx="560" cy="110" r="40" fill="#fff" opacity=".7"/>
+<path d="M0 230 L140 150 L260 220 L400 120 L560 230 L700 160 L800 220 V440 H0Z" fill="#8fa3ad"/>
+<rect x="0" y="215" width="800" height="40" fill="#fff" opacity=".45"/>
+<path d="M0 290 L120 230 L260 290 L420 210 L600 300 L800 250 V440 H0Z" fill="#6c8794"/>
+<rect x="0" y="290" width="800" height="46" fill="#fff" opacity=".5"/>
+<path d="M0 350 L180 300 L340 350 L520 310 L800 360 V440 H0Z" fill="#4a6a5c"/>
+<rect x="0" y="360" width="800" height="40" fill="#fff" opacity=".35"/>
+<path d="M0 405 Q220 380 420 408 T800 398 V440 H0Z" fill="#2f4a3d"/>
+<rect x="360" y="352" width="10" height="46" fill="#3a2f22"/><path d="M340 398 H390 L365 345Z" fill="#35553f"/>
+</svg>

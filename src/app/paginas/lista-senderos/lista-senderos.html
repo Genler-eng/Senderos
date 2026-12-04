@@ -1,0 +1,34 @@
+<h2>Todos los senderos</h2>
+
+@if (aviso() === 'sin-favoritos') {
+  <p role="status" class="aviso">Guarda un sendero para ver tus favoritos.</p>
+}
+
+<nav aria-label="Filtrar por dificultad">
+  <a routerLink="/senderos" queryParamsHandling="merge" [queryParams]="{ dificultad: null }">Todas</a>
+  @for (n of niveles; track n) {
+    <a routerLink="/senderos" queryParamsHandling="merge" [queryParams]="{ dificultad: n }">{{ n }}</a>
+  }
+</nav>
+
+<nav aria-label="Ordenar">
+  <a routerLink="/senderos" queryParamsHandling="merge" [queryParams]="{ orden: 'nombre' }">A–Z</a>
+  <a routerLink="/senderos" queryParamsHandling="merge" [queryParams]="{ orden: 'distancia' }">Más cortos primero</a>
+</nav>
+
+@if (catalogo.cargando()) {
+  <p role="status">Cargando senderos…</p>
+} @else if (catalogo.error()) {
+  <p role="alert">No pudimos cargar los senderos. Intenta de nuevo.</p>
+} @else {
+  <section class="rejilla">
+    @for (s of visibles(); track s.id) {
+      <app-tarjeta-sendero
+        [sendero]="s"
+        [esFavorito]="favoritos.esFavorito(s.id)"
+        (favorito)="favoritos.alternar($event)" />
+    } @empty {
+      <p>No hay senderos con esa dificultad.</p>
+    }
+  </section>
+}

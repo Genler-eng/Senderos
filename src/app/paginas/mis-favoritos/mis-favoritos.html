@@ -1,0 +1,11 @@
+<h2>Mis favoritos</h2>
+<section class="rejilla">
+  @for (s of guardados(); track s.id) {
+    <app-tarjeta-sendero
+      [sendero]="s"
+      [esFavorito]="true"
+      (favorito)="favoritos.alternar($event)" />
+  } @empty {
+    <p>Aún no tienes favoritos.</p>
+  }
+</section>

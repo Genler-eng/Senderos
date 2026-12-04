@@ -1,0 +1,50 @@
+<h2>Senderos destacados</h2>
+<p>Tienes {{ favoritos.total() }} de {{ catalogo.total() }} en favoritos.</p>
+
+@if (catalogo.cargando()) {
+  <p role="status">Cargando senderos…</p>
+} @else if (catalogo.error()) {
+  <p role="alert">No pudimos cargar los senderos. Intenta de nuevo.</p>
+} @else {
+  <section class="rejilla">
+    @for (s of catalogo.todos(); track s.id) {
+      <app-tarjeta-sendero
+        [sendero]="s"
+        [esFavorito]="favoritos.esFavorito(s.id)"
+        (favorito)="favoritos.alternar($event)" />
+    } @empty {
+      <p>Aún no hay senderos.</p>
+    }
+  </section>
+}
+
+<h2>Refugios</h2>
+<p>Reservas pedidas: {{ reservas() }}</p>
+@if (refugios.cargando()) {
+  <p role="status">Cargando refugios…</p>
+} @else if (refugios.error()) {
+  <p role="alert">No pudimos cargar los refugios.</p>
+} @else {
+  <section class="rejilla">
+    @for (r of refugios.todos(); track r.id) {
+      <app-tarjeta-refugio [refugio]="r" (reservar)="reservar($event)" />
+    } @empty {
+      <p>Aún no hay refugios.</p>
+    }
+  </section>
+}
+
+<h2>Tu mochila</h2>
+<p>Te faltan {{ mochila.faltan() }} objetos.</p>
+<button type="button" (click)="mochila.agregar('Agua')">Agua</button>
+<button type="button" (click)="mochila.agregar('Linterna')">Linterna</button>
+<ul>
+  @for (o of mochila.lista(); track $index) {
+    <li>
+      {{ o.nombre }} {{ o.listo ? '✔' : '' }}
+      @if (!o.listo) {
+        <button type="button" (click)="mochila.marcar(o.nombre)">Listo</button>
+      }
+    </li>
+  }
+</ul>

@@ -1,0 +1,6 @@
+<h3>Fotos de «{{ id() }}»</h3>
+<div class="galeria">
+  @for (f of fotos; track f.alt) {
+    <img [src]="f.src" [alt]="f.alt" width="240" height="160" />
+  }
+</div>

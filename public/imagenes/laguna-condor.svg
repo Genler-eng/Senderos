@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440"><defs><linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d5d73"/><stop offset=".6" stop-color="#f3b27a"/><stop offset="1" stop-color="#f7d9a8"/></linearGradient></defs>
+<rect width="800" height="440" fill="url(#cielo)"/>
+<circle cx="610" cy="120" r="46" fill="#ffe9a8" opacity=".9"/>
+<path d="M0 260 L120 170 L220 240 L360 140 L500 250 L640 180 L800 260 V440 H0Z" fill="#5d7f86"/>
+<path d="M0 300 L150 230 L300 290 L450 215 L620 295 L800 240 V440 H0Z" fill="#3f6b63"/>
+<ellipse cx="400" cy="360" rx="260" ry="48" fill="#2f5a66"/>
+<ellipse cx="400" cy="356" rx="220" ry="34" fill="#4d8a99" opacity=".8"/>
+<path d="M0 390 Q200 350 400 390 T800 380 V440 H0Z" fill="#2c4a38"/>
+<g fill="#7a6a3a"><rect x="90" y="360" width="8" height="40"/><rect x="640" y="365" width="8" height="38"/><rect x="720" y="372" width="8" height="34"/></g>
+<g fill="#b7c27a"><circle cx="94" cy="356" r="16"/><circle cx="644" cy="361" r="15"/><circle cx="724" cy="368" r="14"/></g>
+</svg>

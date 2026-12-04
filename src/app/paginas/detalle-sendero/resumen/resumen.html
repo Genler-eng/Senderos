@@ -1,0 +1,19 @@
+@if (sendero(); as s) {
+  <h3>Resumen</h3>
+  <p>Región: {{ s.region }} · Dificultad: {{ s.dificultad }}</p>
+}
+
+<h4>Refugios cercanos</h4>
+@if (refugios.cargando()) {
+  <p role="status">Cargando refugios…</p>
+} @else if (refugios.error()) {
+  <p role="alert">No pudimos cargar los refugios.</p>
+} @else {
+  <ul>
+    @for (r of cercanos(); track r.id) {
+      <li>{{ r.nombre }} · {{ r.capacidad }} personas</li>
+    } @empty {
+      <li>Este sendero no tiene refugios cercanos.</li>
+    }
+  </ul>
+}

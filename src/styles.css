@@ -1,0 +1,63 @@
+:root {
+  --verde-900: #12372a;
+  --verde-700: #1f6b4f;
+  --verde-500: #2e8b63;
+  --verde-100: #e3f2ea;
+  --tierra: #c98b4a;
+  --texto: #1d2b24;
+  --suave: #5b6b63;
+  --borde: #dbe6df;
+  --fondo: #f6f9f7;
+  --sombra: 0 1px 2px rgba(18, 55, 42, 0.06), 0 8px 24px rgba(18, 55, 42, 0.08);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--texto);
+  background: var(--fondo);
+  line-height: 1.55;
+}
+
+h2 { font-size: 1.6rem; margin: 2rem 0 0.25rem; color: var(--verde-900); }
+h2:first-child { margin-top: 0.5rem; }
+h3, h4 { color: var(--verde-900); }
+p { color: var(--suave); }
+a { color: var(--verde-700); }
+code { background: var(--verde-100); padding: 2px 6px; border-radius: 6px; }
+
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.25rem;
+  margin: 1rem 0;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid var(--verde-500);
+  background: white;
+  color: var(--verde-700);
+  padding: 0.4rem 0.95rem;
+  border-radius: 999px;
+  transition: background 0.15s, color 0.15s, transform 0.1s;
+}
+button:hover { background: var(--verde-500); color: white; }
+button:active { transform: scale(0.97); }
+button[type='submit'] { background: var(--verde-700); border-color: var(--verde-700); color: white; }
+button[type='submit']:hover { background: var(--verde-900); }
+
+form { display: grid; gap: 0.6rem; max-width: 460px; background: white; padding: 1.25rem; border: 1px solid var(--borde); border-radius: 16px; box-shadow: var(--sombra); }
+label { display: grid; gap: 0.25rem; font-weight: 600; color: var(--verde-900); }
+input, textarea { font: inherit; padding: 0.55rem 0.75rem; border: 1px solid var(--borde); border-radius: 10px; background: #fff; }
+input:focus, textarea:focus { outline: 2px solid var(--verde-500); border-color: transparent; }
+textarea { min-height: 110px; resize: vertical; }
+
+.error { color: #b3261e; }
+.exito { background: #d7f5df; color: #14532d; padding: 0.6rem 0.9rem; border-radius: 10px; }
+
+ul { padding-left: 1.2rem; }
+li { margin: 0.2rem 0; }

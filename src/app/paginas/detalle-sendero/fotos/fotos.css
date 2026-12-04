@@ -1,0 +1,1 @@
+.galeria { display: flex; gap: .5rem; flex-wrap: wrap; } img { border-radius: 8px; max-width: 100%; height: auto; }

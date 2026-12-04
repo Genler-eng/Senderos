@@ -1,0 +1,6 @@
+.portada { display: block; width: 100%; max-height: 320px; object-fit: cover; border-radius: 16px; box-shadow: var(--sombra); margin-bottom: 1rem; }
+.pestanas { display: flex; gap: 0.25rem; flex-wrap: wrap; border-bottom: 1px solid var(--borde); margin: 1.25rem 0; }
+.pestanas a { padding: 0.5rem 0.9rem; text-decoration: none; color: var(--suave); border-bottom: 3px solid transparent; }
+.pestanas a:hover { color: var(--verde-700); }
+.activa { border-bottom-color: var(--verde-500) !important; color: var(--verde-900) !important; font-weight: 700; }
+button { margin-right: 0.5rem; margin-top: 1rem; }

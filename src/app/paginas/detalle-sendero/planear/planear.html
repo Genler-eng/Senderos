@@ -1,0 +1,28 @@
+<h3>Planea tu salida</h3>
+@if (enviado()) {
+  <p role="status">¡Salida agendada!</p>
+}
+<form [formRoot]="plan">
+  <label>Responsable <input [formField]="plan.responsable" /></label>
+  @if (plan.responsable().touched() && plan.responsable().invalid()) {
+    @for (e of plan.responsable().errors(); track e.kind) {
+      <small class="error">{{ e.message }}</small>
+    }
+  }
+
+  <label>Correo <input type="email" [formField]="plan.correo" /></label>
+  @if (plan.correo().touched() && plan.correo().invalid()) {
+    @for (e of plan.correo().errors(); track e.kind) {
+      <small class="error">{{ e.message }}</small>
+    }
+  }
+
+  <label>Personas <input type="number" [formField]="plan.personas" /></label>
+  @if (plan.personas().touched() && plan.personas().invalid()) {
+    @for (e of plan.personas().errors(); track e.kind) {
+      <small class="error">{{ e.message }}</small>
+    }
+  }
+
+  <button type="submit">Agendar salida</button>
+</form>
